@@ -1,0 +1,22 @@
+# Real configuration files contain your password / server address — never commit these.
+# Only the *.example.json templates should be tracked.
+server/config.json
+client/config.json
+
+# Runtime data (encrypted blobs uploaded to the server)
+server/storage/
+storage/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

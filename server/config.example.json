@@ -1,0 +1,6 @@
+{
+  "password": "changeme-please",
+  "bind_host": "0.0.0.0",
+  "port": 5050,
+  "storage_dir": "storage"
+}

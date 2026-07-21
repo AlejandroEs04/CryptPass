@@ -1,0 +1,14 @@
+[Unit]
+Description=Cryptpass encrypted file transfer server
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USERNAME
+WorkingDirectory=/home/YOUR_USERNAME/Cryptpass
+ExecStart=/home/YOUR_USERNAME/Cryptpass/venv/bin/python3 server/server.py --config server/config.json
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

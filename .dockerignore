@@ -1,0 +1,20 @@
+# Windows-only GUI client isn't needed in the server image
+client/
+
+# Never bake secrets or runtime data into the image; mount these at runtime instead
+server/config.json
+server/storage/
+storage/
+
+# Python / VCS / editor cruft
+**/__pycache__/
+**/*.pyc
+.git/
+.gitignore
+venv/
+.venv/
+.claude/
+
+# Docs, not needed at runtime
+*.md
+requirements-client.txt
